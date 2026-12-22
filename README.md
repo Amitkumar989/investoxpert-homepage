@@ -2,6 +2,8 @@
 
 The InvestoXpert homepage brings property discovery, market information, and the company's services together in one page. It is built with Next.js, React, TypeScript, and Tailwind CSS.
 
+Live site: [investoxpert-homepage-iota.vercel.app](https://investoxpert-homepage-iota.vercel.app)
+
 ## Getting started
 
 Use Node.js and npm, then install the project dependencies and start the development server:

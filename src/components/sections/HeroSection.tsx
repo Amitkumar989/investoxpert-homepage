@@ -16,7 +16,7 @@ export function HeroSection() {
           src="/images/hero-bg.png"
           alt="Happy Indian family in their new modern home"
           fill
-          priority
+          preload
           className="object-cover object-[42%_20%] md:object-[48%_20%] lg:object-[40%_18%]"
           sizes="(max-width: 1024px) 100vw, 74vw"
         />
@@ -57,7 +57,7 @@ export function HeroSection() {
               alt="InvestoXpert"
               width={142}
               height={60}
-              priority
+              loading="eager"
               className="w-[116px] sm:w-[132px] lg:w-[142px] h-auto"
             />
           </Link>

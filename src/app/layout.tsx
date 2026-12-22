@@ -39,7 +39,10 @@ export default function RootLayout({
       lang="en"
       className={`${poppins.variable} ${inter.variable} ${manrope.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col bg-white text-[#222222] font-sans">
+      <body
+        suppressHydrationWarning
+        className="min-h-full flex flex-col bg-white text-[#222222] font-sans"
+      >
         {children}
       </body>
     </html>

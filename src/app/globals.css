@@ -1,26 +1,102 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --brand-primary: #e51a4b;
+  --brand-primary-hover: #c81540;
+  --ink-black: #000000;
+  --ink-dark: #070a0f;
+  --ink-navy: #00060d;
+  --ink-charcoal: #111111;
+  --ink-heading: #1a1a18;
+  --ink-body: #222222;
+  --ink-nav: #32353b;
+  --ink-muted: #605f61;
+  --ink-subtle: #a0a1a1;
+  --ink-placeholder: #a7a7a7;
+  --surface-white: #ffffff;
+  --surface-strip: #f7f8f8;
+  --surface-warm: #f4f2f1;
+  --surface-ice: #eff4f7;
+  --surface-banner: #ebebeb;
+  --surface-faq: #faf9f9;
+  --surface-cream: #fffdfb;
+  --surface-dark: #0b1310;
+  --surface-dark-card: #0c1411;
+  --border-light: #ebeded;
+  --border-card: #ebe6e6;
+  --border-neutral: #dddddd;
+  --border-dark-card: #312b2b;
+  --score-green: #198838;
+  --score-cream: #f3f3df;
+  --tag-gold: #4d402d;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-brand: var(--brand-primary);
+  --color-brand-hover: var(--brand-primary-hover);
+  --color-ink-dark: var(--ink-dark);
+  --color-ink-navy: var(--ink-navy);
+  --color-ink-charcoal: var(--ink-charcoal);
+  --color-ink-body: var(--ink-body);
+  --color-ink-nav: var(--ink-nav);
+  --color-ink-muted: var(--ink-muted);
+  --color-ink-subtle: var(--ink-subtle);
+  --color-surface-strip: var(--surface-strip);
+  --color-surface-warm: var(--surface-warm);
+  --color-surface-ice: var(--surface-ice);
+  --color-surface-banner: var(--surface-banner);
+  --color-surface-faq: var(--surface-faq);
+  --color-surface-cream: var(--surface-cream);
+  --color-surface-dark: var(--surface-dark);
+  --color-surface-dark-card: var(--surface-dark-card);
+  --color-border-light: var(--border-light);
+  --color-border-card: var(--border-card);
+  --color-border-neutral: var(--border-neutral);
+  --color-score-green: var(--score-green);
+  --color-score-cream: var(--score-cream);
+  --color-tag-gold: var(--tag-gold);
+  --font-sans: var(--font-poppins), "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-inter: var(--font-inter), "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-manrope: var(--font-manrope), "Manrope", ui-sans-serif, system-ui, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--surface-white);
+  color: var(--ink-body);
+  font-family: var(--font-poppins), "Poppins", ui-sans-serif, system-ui, sans-serif;
+  overflow-x: hidden;
+}
+.shadow-figma-cards {
+  box-shadow:
+    0px 2px 4px 0px rgba(0, 0, 0, 0.08),
+    0px 7px 7px 0px rgba(0, 0, 0, 0.06),
+    0px 16px 10px 0px rgba(0, 0, 0, 0.04),
+    0px 29px 12px 0px rgba(0, 0, 0, 0.01);
+}
+
+.shadow-figma-soft {
+  box-shadow:
+    0px 1px 3px 0px rgba(0, 0, 0, 0.08),
+    0px 6px 6px 0px rgba(0, 0, 0, 0.06),
+    0px 13px 8px 0px rgba(0, 0, 0, 0.04),
+    0px 22px 9px 0px rgba(0, 0, 0, 0.01);
+}
+
+.shadow-figma-why {
+  box-shadow:
+    0px 0px 2px 0px rgba(0, 0, 0, 0.08),
+    0px 2px 2px 0px rgba(0, 0, 0, 0.07),
+    0px 5px 4px 0px rgba(0, 0, 0, 0.04),
+    0px 10px 6px 0px rgba(0, 0, 0, 0.01);
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
 }
